@@ -31,6 +31,7 @@ caps:
     - {id: 2212, cat: PC/ISO, desc: "ArchLabs"}
     - {id: 2183, cat: PC/ISO, desc: "Archman"}
     - {id: 2196, cat: PC/ISO, desc: "ArcoLinux"}
+    - {id: 33, cat: PC/ISO, desc: "Argent Linux"}
     - {id: 2216, cat: PC/ISO, desc: "Artix Linux"}
     - {id: 2227, cat: PC/ISO, desc: "AryaLinux"}
     - {id: 2288, cat: PC/ISO, desc: "Audiophile Linux"}
@@ -61,6 +62,7 @@ caps:
     - {id: 2026, cat: PC/ISO, desc: "Cae"}
     - {id: 1220, cat: PC/ISO, desc: "Caine"}
     - {id: 2028, cat: PC/ISO, desc: "Calculate Linux"}
+    - {id: 27, cat: PC/ISO, desc: "CatOS"}
     - {id: 102, cat: PC/ISO, desc: "CentOS"}
     - {id: 1216, cat: PC/ISO, desc: "Chakra"}
     - {id: 2033, cat: PC/ISO, desc: "Chapeau"}
@@ -104,6 +106,7 @@ caps:
     - {id: 2179, cat: PC/ISO, desc: "Endless OS"}
     - {id: 2310, cat: PC/ISO, desc: "EnigmarsOS"}
     - {id: 2223, cat: PC/ISO, desc: "Enso OS"}
+    - {id: 34, cat: PC/ISO, desc: "ENux"}
     - {id: 2043, cat: PC/ISO, desc: "Exe GNU/Linux"}
     - {id: 2045, cat: PC/ISO, desc: "Extix"}
     - {id: 9, cat: PC/ISO, desc: "Ezarcher"}
@@ -126,6 +129,7 @@ caps:
     - {id: 206, cat: PC/ISO, desc: "Gentoo"}
     - {id: 2048, cat: PC/ISO, desc: "GhostBSD"}
     - {id: 210, cat: PC/ISO, desc: "Gnewsense"}
+    - {id: 22, cat: PC/ISO, desc: "GNUSlashLinux"}
     - {id: 216, cat: PC/ISO, desc: "GoboLinux"}
     - {id: 1212, cat: PC/ISO, desc: "GParted"}
     - {id: 220, cat: PC/ISO, desc: "Greenie Linux"}
@@ -138,15 +142,20 @@ caps:
     - {id: 2276, cat: PC/ISO, desc: "Hanthana Linux"}
     - {id: 2186, cat: PC/ISO, desc: "HardenedBSD"}
     - {id: 2200, cat: PC/ISO, desc: "Heads"}
+    - {id: 21, cat: PC/ISO, desc: "Helwan Linux"}
     - {id: 2293, cat: PC/ISO, desc: "Hiren's BootCD+PE"}
     - {id: 2166, cat: PC/ISO, desc: "Huayra Linux"}
+    - {id: 31, cat: PC/ISO, desc: "Hybrid-d77"}
     - {id: 2244, cat: PC/ISO, desc: "Hyperbola GNU"}
+    - {id: 20, cat: PC/ISO, desc: "Infinity Linux"}
     - {id: 252, cat: PC/ISO, desc: "IPFire"}
+    - {id: 30, cat: PC/ISO, desc: "Kader⁴²"}
     - {id: 2294, cat: PC/ISO, desc: "Kaisen Linux"}
     - {id: 2051, cat: PC/ISO, desc: "Kali"}
     - {id: 2052, cat: PC/ISO, desc: "KaOS"}
     - {id: 2053, cat: PC/ISO, desc: "Karoshi"}
     - {id: 2181, cat: PC/ISO, desc: "KDE Neon"}
+    - {id: 23, cat: PC/ISO, desc: "KibaOS"}
     - {id: 277, cat: PC/ISO, desc: "Knoppix"}
     - {id: 2054, cat: PC/ISO, desc: "Kolibri"}
     - {id: 287, cat: PC/ISO, desc: "Kubuntu"}
@@ -172,15 +181,18 @@ caps:
     - {id: 10, cat: PC/ISO, desc: "MagOS Linux"}
     - {id: 2071, cat: PC/ISO, desc: "MakuluLinux"}
     - {id: 2073, cat: PC/ISO, desc: "Manjaro"}
+    - {id: 28, cat: PC/ISO, desc: "Maple Linux"}
     - {id: 343, cat: PC/ISO, desc: "MidnightBSD"}
     - {id: 2075, cat: PC/ISO, desc: "Minino"}
     - {id: 2076, cat: PC/ISO, desc: "Minix"}
     - {id: 2300, cat: PC/ISO, desc: "MocaccinoOS"}
+    - {id: 19, cat: PC/ISO, desc: "MODICIA O.S."}
     - {id: 2163, cat: PC/ISO, desc: "MOFO Linux"}
     - {id: 2241, cat: PC/ISO, desc: "MorpheusArch Linux"}
     - {id: 369, cat: PC/ISO, desc: "Musix"}
     - {id: 2177, cat: PC/ISO, desc: "MX Linux"}
     - {id: 373, cat: PC/ISO, desc: "Mythbuntu"}
+    - {id: 25, cat: PC/ISO, desc: "NagisinnraLinux"}
     - {id: 2302, cat: PC/ISO, desc: "NakeDeb"}
     - {id: 2217, cat: PC/ISO, desc: "Namib GNU/Linux"}
     - {id: 2078, cat: PC/ISO, desc: "NAS4Free"}
@@ -198,6 +210,7 @@ caps:
     - {id: 401, cat: PC/ISO, desc: "OpenBSD"}
     - {id: 2089, cat: PC/ISO, desc: "Openelec"}
     - {id: 2090, cat: PC/ISO, desc: "OpenIndiana"}
+    - {id: 29, cat: PC/ISO, desc: "openKylin"}
     - {id: 7, cat: PC/ISO, desc: "Openmamba GNU/Linux"}
     - {id: 2091, cat: PC/ISO, desc: "OpenMandriva Lx"}
     - {id: 2092, cat: PC/ISO, desc: "Openmediavault"}
@@ -251,6 +264,7 @@ caps:
     - {id: 2305, cat: PC/ISO, desc: "Rescuezilla"}
     - {id: 2270, cat: PC/ISO, desc: "Resilient Linux"}
     - {id: 2116, cat: PC/ISO, desc: "Robolinux"}
+    - {id: 32, cat: PC/ISO, desc: "Rocky Linux"}
     - {id: 1223, cat: PC/ISO, desc: "Rosa"}
     - {id: 2117, cat: PC/ISO, desc: "Runtu"}
     - {id: 14, cat: PC/ISO, desc: "Sabayon"}
@@ -296,6 +310,7 @@ caps:
     - {id: 194, cat: PC/ISO, desc: "TrueNAS"}
     - {id: 2195, cat: PC/ISO, desc: "TrueOS"}
     - {id: 2271, cat: PC/ISO, desc: "Tsurugi Linux"}
+    - {id: 26, cat: PC/ISO, desc: "TTOS Linux"}
     - {id: 2140, cat: PC/ISO, desc: "TurnKey"}
     - {id: 2206, cat: PC/ISO, desc: "UBOS"}
     - {id: 563, cat: PC/ISO, desc: "Ubuntu"}
@@ -327,9 +342,10 @@ caps:
     - {id: 2251, cat: PC/ISO, desc: "XigmaNAS"}
     - {id: 2229, cat: PC/ISO, desc: "XiVa Studio"}
     - {id: 607, cat: PC/ISO, desc: "Xubuntu"}
+    - {id: 24, cat: PC/ISO, desc: "ZelixOS"}
     - {id: 612, cat: PC/ISO, desc: "Zen"}
     - {id: 2159, cat: PC/ISO, desc: "Zentyal"}
-    - {id: 346, cat: PC/ISO, desc: "Zenwalk Linux"}
+    - {id: 346, cat: PC/ISO, desc: "Zenwalk GNU Linux"}
     - {id: 2160, cat: PC/ISO, desc: "Zeroshell"}
     - {id: 2193, cat: PC/ISO, desc: "Zevenet"}
     - {id: 1233, cat: PC/ISO, desc: "Zorin"}
