@@ -10,6 +10,77 @@ the grouped feature/fix commit list beneath it.
 
 ## [Unreleased]
 
+## [0.3.0-alpha] - 2026-11-19
+
+A parity and hardening release: two months of engine fixes against Jackett's Cardigann
+behaviour, native-driver parity batches, 58 new vendored tracker definitions (590 total),
+and a large internal simplification pass. Still an **alpha** — back up your `/config`
+directory (SQLite DB **and** the encryption keyfile) before upgrading.
+
+### ⚠️ Breaking
+
+- The `harbrr version` subcommand is gone; use `harbrr --version`. `harbrr smoke` no longer
+  prompts interactively and fails fast with a template when a `SMOKE_*` variable is missing.
+- Cache stats API: the `trackerHitsSaved` / `hitsSaved` aliases and the row-derived
+  `totalHits` are removed; read `hits`.
+- The torznab AnimeTosho preset id is now `animetosho-torrent` so it no longer shadows the
+  usenet preset of the same name.
+
+### 🧩 Definitions
+
+- 58 new vendored Cardigann definitions, including bytepeer, hdchina, redangel, sagmire,
+  uatorrent, binarybay, stellarwinds and a wave of `-api` UNIT3D sites; ~230 definition
+  updates refreshed from upstream.
+- New `base64decode` / `base64encode` template filters, mirroring .NET's URL-safe Base64.
+- Drop-ins now shadow a vendored definition by content `id`, not filename.
+
+### 🔧 Cardigann engine parity
+
+- Rows: `rows.multiple` is honoured for JSON rows (array- and object-shaped, in document
+  order); a JSON `case` with no matching arm falls through instead of failing the response.
+- Fields: an optional field's selector/filter error keeps the row; `dateparse` layout
+  mismatches pass the raw value through; an empty required date is a field error.
+- Dates: colon-less `zzz` offsets, English month names under `fr-FR` defs, and yearless
+  Feb 29 validated against the defaulted year.
+- Regex: RE2 shorthand classes match .NET's Unicode definitions; empty-matchable patterns
+  route to regexp2.
+- Login responses are transcoded through the definition's encoding; solver cookies are
+  seeded host-wide; XML feeds with a non-UTF-8 prolog charset decode.
+
+### 🧭 Native drivers
+
+- iptorrents: logged-in marker checked on every search; astral runes in title cleanup.
+- animebytes: classified gateway/status errors, BR-DISK/HEVC/AVC/Remux transforms, season
+  from the group title.
+- hdbits: `tvdbid` in TV caps and imdb episode scope. torrentday: tracker row order kept.
+- BroadcastheNet: ratioless volume factors and seed time. MyAnonamouse: `fl_vip` is
+  freeleech only for VIP accounts; language/filetype/VIP title suffixes. BeyondHD:
+  search-term sanitization. GazelleGames: learned passkey no longer races failover.
+- Torznab presets fetch live `?t=caps` so child and custom categories map; newznab
+  `pubDate` is normalized to RFC 3339 so usenet releases stop sorting as "now".
+
+### 🖥 Web UI & API
+
+- Indexers table: a Usage column (query count, last-query age, idle after 7 days), a
+  Failover pill with the active host, and an *Idle indexers* dashboard tile.
+- Request pacing: a global default request spacing in Settings and a per-indexer override
+  in the indexer form's Advanced section; `Pin to configured host` disables failover.
+- Search result titles link to the indexer's release page.
+- Failover standing is served on the indexer list, dropping the per-slug fan-out.
+
+### 🛡 Platform fixes
+
+- Torznab: resolve errors return HTTP 500 (not 200), list-valued cache headers are read in
+  full, `/dl` responses carry no-store cache directives, and a long slug is no longer
+  redacted out of its own self URL.
+- Backups: a restore now invalidates every cached setting. OIDC discovery no longer blocks
+  startup. `freeleech` is reported consistently on get/add/list.
+- Download clients: qBittorrent credential-free test actually contacts the server; SABnzbd
+  test uses a key-checked mode; Deluge closes the socket on a failed login; proxy
+  basic-auth passwords are redacted from test-connection errors.
+
+<!-- release-header-end -->
+
 ## [0.2.0-alpha] - 2026-09-09
 
 Two months of hardening since the first alpha: a download-client platform, a tri-state
