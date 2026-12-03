@@ -428,6 +428,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Spirit of Revolution | ✅ | ⬜ |
 | SportsCora (API) | ✅ | ⬜ |
 | SportsCult | ✅ | ⬜ |
+| SportsHD (API) | ✅ | ⬜ |
 | SpringSunday | ✅ | ⬜ |
 | Stellarwinds | ✅ | ⬜ |
 | Superbits | ✅ | ⬜ |
@@ -444,7 +445,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | The Falling Angels | ✅ | ⬜ |
 | The Geeks | ✅ | ⬜ |
 | The Kitchen | ✅ | ⬜ |
-| The New Heaven | ✅ | ⬜ |
 | The New Retro | ✅ | ⬜ |
 | The Occult | ✅ | ⬜ |
 | The Old School (API) | ✅ | ⬜ |
@@ -523,7 +523,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | ZRPT (自然) | ✅ | ⬜ |
 | ZXX CLUB | ✅ | ⬜ |
 
-### Semi-private (60)
+### Semi-private (61)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -548,6 +548,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Gay-Torrents.net | ✅ | ⬜ |
 | HDGalaKtik | ✅ | ⬜ |
 | HellTorrents | ✅ | ⬜ |
+| HunTorrent | ✅ | ⬜ |
 | Il Corsaro Blu | ✅ | ⬜ |
 | ilDraGoNeRo | ✅ | ⬜ |
 | Kinorun | ✅ | ⬜ |
@@ -588,7 +589,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | UzTracker | ✅ | ⬜ |
 | Ztracker | ✅ | ⬜ |
 
-### Public (84)
+### Public (83)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -658,7 +659,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | torrent-pirat | ✅ | ⬜ |
 | torrent.by | ✅ | ⬜ |
 | Torrent9 | ✅ | ⬜ |
-| Torrent[CORE] | ✅ | ⬜ |
 | TorrentByte | ✅ | ⬜ |
 | TorrentDownload | ✅ | ⬜ |
 | TorrentGalaxyClone | ✅ | ⬜ |
