@@ -50,7 +50,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -trimpath \
 #     a directory with a mode, none of which care about architecture
 # Keeping this stage native is what lets the final stage hold zero RUN instructions, so a
 # multi-arch build needs no QEMU at all — see the note above the final stage.
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS rootfs
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS rootfs
 RUN apk add --no-cache ca-certificates tzdata \
  && addgroup -S harbrr && adduser -S -G harbrr -H -u 1000 harbrr \
  && mkdir -p /config && chown harbrr:harbrr /config && chmod 700 /config
@@ -60,7 +60,7 @@ RUN apk add --no-cache ca-certificates tzdata \
 # `docker/setup-qemu-action` cost ~17s per arm64 CI run to install those binfmt handlers.
 # Everything is prepared natively in `rootfs` above and copied in. wget (busybox) is in
 # the base image already for the healthcheck. Keep it RUN-free.
-FROM alpine:3.24
+FROM alpine:3.25
 COPY --from=rootfs /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
 COPY --from=rootfs /usr/share/zoneinfo /usr/share/zoneinfo
 # passwd/group carry the harbrr account. Both stages are the same alpine version, so these
