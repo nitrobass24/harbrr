@@ -10,7 +10,7 @@ Cardigann can't express — and how far each is validated.
   account on that tracker). See **[Test status](test-status.md)** for the evidence behind this
   column and the auth/fetch patterns proven live.
 
-**631 trackers** total: 588 Cardigann corpus (all built) · 26 native drivers built · 17 native
+**630 trackers** total: 587 Cardigann corpus (all built) · 26 native drivers built · 17 native
 drivers planned. To configure one, see **[Adding an indexer](guides/add-indexer.md)**.
 
 ## Native drivers
@@ -74,7 +74,7 @@ Native drivers we have issues for but haven't built. 👍 or comment on the issu
 
 Served through the shared engine from the vendored Jackett snapshot — all built. Live-tested where an operator instance covers them.
 
-### Private (444)
+### Private (443)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -307,7 +307,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | March | ✅ | ⬜ |
 | Matrix | ✅ | ⬜ |
 | MDAN | ✅ | ⬜ |
-| Memphis | ✅ | ⬜ |
 | MeseVilág | ✅ | ⬜ |
 | MetalGuru | ✅ | ⬜ |
 | MidnightScene | ✅ | ⬜ |
@@ -351,7 +350,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Peeratiko | ✅ | ⬜ |
 | PeerGarden | ✅ | ⬜ |
 | Peers.FM | ✅ | ⬜ |
-| Periodical | ✅ | ⬜ |
 | Phoenix Project | ✅ | ⬜ |
 | PhoenixPT (凤凰PT) | ✅ | ⬜ |
 | PhoenixPT (凤凰PT) (API) | ✅ | ⬜ |
@@ -374,6 +372,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | PTFiles | ✅ | ⬜ |
 | PThome | ✅ | ⬜ |
 | PTLGS | ✅ | ⬜ |
+| PTSBAO (API) | ✅ | ⬜ |
 | PTSBAO (烧包) | ✅ | ⬜ |
 | PTSKIT | ✅ | ⬜ |
 | PTSKIT (API) | ✅ | ⬜ |
