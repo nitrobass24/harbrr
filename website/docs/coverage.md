@@ -10,7 +10,7 @@ Cardigann can't express — and how far each is validated.
   account on that tracker). See **[Test status](test-status.md)** for the evidence behind this
   column and the auth/fetch patterns proven live.
 
-**630 trackers** total: 587 Cardigann corpus (all built) · 26 native drivers built · 17 native
+**633 trackers** total: 590 Cardigann corpus (all built) · 26 native drivers built · 17 native
 drivers planned. To configure one, see **[Adding an indexer](guides/add-indexer.md)**.
 
 ## Native drivers
@@ -74,7 +74,7 @@ Native drivers we have issues for but haven't built. 👍 or comment on the issu
 
 Served through the shared engine from the vendored Jackett snapshot — all built. Live-tested where an operator instance covers them.
 
-### Private (443)
+### Private (446)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -100,6 +100,8 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | alingPT | ✅ | ⬜ |
 | alingPT (API) | ✅ | ⬜ |
 | Amigos Share Club | ✅ | ⬜ |
+| Angel-of-Liberty | ✅ | ⬜ |
+| AnimeCove (API) | ✅ | ⬜ |
 | AnimeTorrents.ro | ✅ | ⬜ |
 | AnimeWorld (API) | ✅ | ⬜ |
 | Anthelion (API) | ✅ | ✅ |
@@ -132,6 +134,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Bittorrentfiles | ✅ | ⬜ |
 | BiTTuRK | ✅ | ⬜ |
 | BJ-Share | ✅ | ⬜ |
+| BlueBird | ✅ | ⬜ |
 | BlueTorrents | ✅ | ⬜ |
 | BlurayTracker | ✅ | ⬜ |
 | Blutopia (API) | ✅ | ⬜ |
@@ -522,7 +525,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | ZRPT (自然) | ✅ | ⬜ |
 | ZXX CLUB | ✅ | ⬜ |
 
-### Semi-private (61)
+### Semi-private (60)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -573,7 +576,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | RGFootball | ✅ | ⬜ |
 | RinTor | ✅ | ⬜ |
 | RiperAM | ✅ | ⬜ |
-| RUDUB | ✅ | ⬜ |
 | Rustorka | ✅ | ⬜ |
 | seleZen | ✅ | ⬜ |
 | Sk-CzTorrent | ✅ | ⬜ |
@@ -588,7 +590,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | UzTracker | ✅ | ⬜ |
 | Ztracker | ✅ | ⬜ |
 
-### Public (83)
+### Public (84)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -624,6 +626,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Mac Torrents Download | ✅ | ⬜ |
 | Magnet Cat | ✅ | ⬜ |
 | MagnetDownload | ✅ | ⬜ |
+| Magnetissimo (Local DHT) | ✅ | ⬜ |
 | MegaPeer | ✅ | ⬜ |
 | Mikan | ✅ | ⬜ |
 | MixtapeTorrent | ✅ | ⬜ |
