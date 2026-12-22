@@ -10,7 +10,7 @@ Cardigann can't express — and how far each is validated.
   account on that tracker). See **[Test status](test-status.md)** for the evidence behind this
   column and the auth/fetch patterns proven live.
 
-**633 trackers** total: 590 Cardigann corpus (all built) · 26 native drivers built · 17 native
+**631 trackers** total: 588 Cardigann corpus (all built) · 26 native drivers built · 17 native
 drivers planned. To configure one, see **[Adding an indexer](guides/add-indexer.md)**.
 
 ## Native drivers
@@ -74,7 +74,7 @@ Native drivers we have issues for but haven't built. 👍 or comment on the issu
 
 Served through the shared engine from the vendored Jackett snapshot — all built. Live-tested where an operator instance covers them.
 
-### Private (446)
+### Private (445)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -97,8 +97,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Aidoru!Online | ✅ | ⬜ |
 | Aither (API) | ✅ | ✅ |
 | AlaBala (API) | ✅ | ⬜ |
-| alingPT | ✅ | ⬜ |
-| alingPT (API) | ✅ | ⬜ |
 | Amigos Share Club | ✅ | ⬜ |
 | Angel-of-Liberty | ✅ | ⬜ |
 | AnimeCove (API) | ✅ | ⬜ |
@@ -112,7 +110,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | ArabTorrents | ✅ | ⬜ |
 | AsianCinema | ✅ | ⬜ |
 | AsianDVDClub | ✅ | ⬜ |
-| AstraTorrent | ✅ | ⬜ |
 | Audiences | ✅ | ⬜ |
 | AudioNews | ✅ | ⬜ |
 | Aussierul.es | ✅ | ⬜ |
@@ -138,6 +135,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | BlueTorrents | ✅ | ⬜ |
 | BlurayTracker | ✅ | ⬜ |
 | Blutopia (API) | ✅ | ⬜ |
+| BookVault (API) | ✅ | ⬜ |
 | Borgzelle | ✅ | ⬜ |
 | Boxing Torrents | ✅ | ⬜ |
 | BTArg | ✅ | ⬜ |
@@ -178,7 +176,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | DataScene (API) | ✅ | ⬜ |
 | DaXiangJiao (大香蕉) | ✅ | ⬜ |
 | DaXiangJiao (大香蕉) (API) | ✅ | ⬜ |
-| Deep-Water (API) | ✅ | ⬜ |
 | Depth Studio | ✅ | ⬜ |
 | Depth Studio (API) | ✅ | ⬜ |
 | DesiTorrents (API) | ✅ | ⬜ |
@@ -411,6 +408,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | SBPT | ✅ | ⬜ |
 | SceneRush | ✅ | ⬜ |
 | SceneTime (API) | ✅ | ⬜ |
+| Secret Cinema | ✅ | ⬜ |
 | SeedCore (API) | ✅ | ⬜ |
 | SeedFile | ✅ | ⬜ |
 | seedpool (API) | ✅ | ✅ |
@@ -515,6 +513,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | XWT-Classics2FA | ✅ | ⬜ |
 | XWtorrents | ✅ | ⬜ |
 | XWtorrents2FA | ✅ | ⬜ |
+| YemaPT | ✅ | ⬜ |
 | YggReborn (API) | ✅ | ⬜ |
 | YUSCENE (API) | ✅ | ✅ |
 | Zappateers | ✅ | ⬜ |
@@ -525,7 +524,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | ZRPT (自然) | ✅ | ⬜ |
 | ZXX CLUB | ✅ | ⬜ |
 
-### Semi-private (60)
+### Semi-private (59)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -582,7 +581,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | SkTorrent.org | ✅ | ⬜ |
 | themixingbowl | ✅ | ⬜ |
 | TorrentMasters | ✅ | ⬜ |
-| TR4KER | ✅ | ⬜ |
 | TrahT | ✅ | ⬜ |
 | TribalMixes | ✅ | ⬜ |
 | UATorrent | ✅ | ⬜ |
@@ -597,6 +595,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | 0Magnet | ✅ | ⬜ |
 | 1337x | ✅ | ⬜ |
 | 52BT | ✅ | ⬜ |
+| 97D | ✅ | ⬜ |
 | ACG.RIP | ✅ | ⬜ |
 | Anibt | ✅ | ⬜ |
 | Anime Tosho | ✅ | ⬜ |
@@ -665,7 +664,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | TorrentDownload | ✅ | ⬜ |
 | TorrentGalaxyClone | ✅ | ⬜ |
 | TorrentKitty | ✅ | ⬜ |
-| TorrentProject2 | ✅ | ⬜ |
 | Torrentsome | ✅ | ⬜ |
 | Torrenttip | ✅ | ⬜ |
 | U3C3 | ✅ | ⬜ |
