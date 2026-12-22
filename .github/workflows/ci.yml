@@ -313,7 +313,7 @@ jobs:
     name: web-checks
     runs-on: self-hosted
     container:
-      image: oven/bun:1.4.4-alpine
+      image: oven/bun:1.5.0-alpine
       # Host-disk bun package cache, shared by every frontend job (concurrent
       # installs are safe — the cache is content-addressed and lock-protected).
       # All frontend jobs run as root, so the cache has a single writer uid.
@@ -355,7 +355,7 @@ jobs:
     name: web
     runs-on: self-hosted
     container:
-      image: oven/bun:1.4.4-alpine
+      image: oven/bun:1.5.0-alpine
       # Host-disk bun cache — see web-checks. This job heads the run's critical
       # path (web -> web-e2e / docker -> docker-merge), so its install time is
       # wall-clock for the whole run.
@@ -468,7 +468,7 @@ jobs:
     name: web-e2e
     runs-on: self-hosted
     container:
-      image: mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579
+      image: mcr.microsoft.com/playwright:v1.66.0-noble@sha256:34fd38488e4367bb217f88795119f8f07eb2822ee8684d7f24d3430945319bbe
       # Host-disk Go caches, same rationale as backend-test: this job sits on the
       # run's critical path (web -> web-e2e -> docker-merge), and the actions/cache
       # pair it replaced spent ~30s SAVING at job end plus a cold `go build` (~28s)
@@ -503,7 +503,7 @@ jobs:
       # The Playwright image ships node, not bun. The npm wrapper package is the
       # cheapest way in — it just fetches the pinned bun binary (no build step).
       - name: install bun
-        run: npm install -g bun@1.4.4
+        run: npm install -g bun@1.5.0
       - name: install
         working-directory: web
         run: bun install --frozen-lockfile
