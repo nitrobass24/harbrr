@@ -74,7 +74,7 @@ Native drivers we have issues for but haven't built. 👍 or comment on the issu
 
 Served through the shared engine from the vendored Jackett snapshot — all built. Live-tested where an operator instance covers them.
 
-### Private (445)
+### Private (448)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -197,7 +197,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | exitorrent.org | ✅ | ⬜ |
 | Explosiv-World | ✅ | ⬜ |
 | ExtremeBits | ✅ | ⬜ |
-| F1Carreras (API) | ✅ | ✅ |
 | FANO.IN | ✅ | ⬜ |
 | Fappaizuri | ✅ | ⬜ |
 | Fappaizuri2FA | ✅ | ⬜ |
@@ -230,10 +229,9 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | HD-Space | ✅ | ✅ |
 | HD-SpaceCookie | ✅ | ⬜ |
 | HD-Torrents | ✅ | ✅ |
+| HD-Torrents (2FA) | ✅ | ⬜ |
 | HD-UNiT3D (API) | ✅ | ⬜ |
 | HDArea | ✅ | ⬜ |
-| HDBao | ✅ | ⬜ |
-| HDBao (API) | ✅ | ⬜ |
 | HDChina | ✅ | ⬜ |
 | HDCiTY | ✅ | ⬜ |
 | HDClone | ✅ | ⬜ |
@@ -321,6 +319,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Musopia (音乐乌托邦) (API) | ✅ | ⬜ |
 | Muxuege | ✅ | ⬜ |
 | MySpleen | ✅ | ⬜ |
+| MySpleen (API) | ✅ | ⬜ |
 | NanyangPT (南洋) | ✅ | ⬜ |
 | nCore | ✅ | ⬜ |
 | New Heaven | ✅ | ⬜ |
@@ -334,6 +333,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | NordicQuality (API) | ✅ | ⬜ |
 | Nostradamus | ✅ | ⬜ |
 | NovaHD | ✅ | ⬜ |
+| NovaHD (API) | ✅ | ⬜ |
 | OKPT | ✅ | ⬜ |
 | Old Greek Tracker (OGT) | ✅ | ⬜ |
 | OldToonsWorld (API) | ✅ | ✅ |
@@ -350,6 +350,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Peeratiko | ✅ | ⬜ |
 | PeerGarden | ✅ | ⬜ |
 | Peers.FM | ✅ | ⬜ |
+| pepetorrent | ✅ | ⬜ |
 | Phoenix Project | ✅ | ⬜ |
 | PhoenixPT (凤凰PT) | ✅ | ⬜ |
 | PhoenixPT (凤凰PT) (API) | ✅ | ⬜ |
@@ -374,10 +375,9 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | PTLGS | ✅ | ⬜ |
 | PTSBAO (API) | ✅ | ⬜ |
 | PTSBAO (烧包) | ✅ | ⬜ |
-| PTSKIT | ✅ | ⬜ |
-| PTSKIT (API) | ✅ | ⬜ |
 | PTTey | ✅ | ⬜ |
 | PTTime | ✅ | ⬜ |
+| PTYING (樱花) | ✅ | ⬜ |
 | PTzone | ✅ | ⬜ |
 | PTzone (API) | ✅ | ⬜ |
 | PT分享站 (itzmx) | ✅ | ⬜ |
@@ -397,6 +397,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Red Angel | ✅ | ⬜ |
 | Red Star Torrent | ✅ | ⬜ |
 | ReelFLiX (API) | ✅ | ✅ |
+| RetroFlix | ✅ | ✅ |
 | RetroMoviesClub (API) | ✅ | ✅ |
 | RetroToon | ✅ | ⬜ |
 | RocketHD (API) | ✅ | ⬜ |
@@ -424,12 +425,13 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | SnowPT | ✅ | ⬜ |
 | SoulVoice (聆音Club) | ✅ | ⬜ |
 | SoulVoice (聆音Club) (API) | ✅ | ⬜ |
+| SpeedApp | ✅ | ⬜ |
 | Speedmaster HD | ✅ | ⬜ |
 | Spirit of Revolution | ✅ | ⬜ |
 | SportsCora (API) | ✅ | ⬜ |
 | SportsCult | ✅ | ⬜ |
-| SportsHD (API) | ✅ | ⬜ |
 | SpringSunday | ✅ | ⬜ |
+| StageAbove (API) | ✅ | ⬜ |
 | Stellarwinds | ✅ | ⬜ |
 | Superbits | ✅ | ⬜ |
 | Swarmazon (API) | ✅ | ⬜ |
@@ -497,6 +499,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | VC-Lib | ✅ | ⬜ |
 | VC-Lib (API) | ✅ | ⬜ |
 | VietMediaF | ✅ | ⬜ |
+| vultu | ✅ | ⬜ |
 | White Angel | ✅ | ⬜ |
 | WinterSakura | ✅ | ⬜ |
 | World-In-HD | ✅ | ⬜ |
@@ -524,7 +527,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | ZRPT (自然) | ✅ | ⬜ |
 | ZXX CLUB | ✅ | ⬜ |
 
-### Semi-private (59)
+### Semi-private (58)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -543,7 +546,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | Electro-Torrent | ✅ | ⬜ |
 | Ex-torrenty | ✅ | ⬜ |
 | ExKinoRay | ✅ | ⬜ |
-| EZTVL | ✅ | ⬜ |
 | Fenyarnyek-Tracker | ✅ | ⬜ |
 | File-Tracker | ✅ | ⬜ |
 | Gay-Torrents.net | ✅ | ⬜ |
@@ -588,7 +590,7 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | UzTracker | ✅ | ⬜ |
 | Ztracker | ✅ | ⬜ |
 
-### Public (84)
+### Public (82)
 
 | Tracker | Built | Live-tested |
 |---|:--:|:--:|
@@ -614,7 +616,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | E-Hentai | ✅ | ⬜ |
 | EBookBay | ✅ | ⬜ |
 | ExtraTorrent.st | ✅ | ⬜ |
-| EZTV | ✅ | ⬜ |
 | FileMood | ✅ | ⬜ |
 | Free JAV Torrent | ✅ | ⬜ |
 | Internet Archive | ✅ | ⬜ |
@@ -660,7 +661,6 @@ Served through the shared engine from the vendored Jackett snapshot — all buil
 | torrent-pirat | ✅ | ⬜ |
 | torrent.by | ✅ | ⬜ |
 | Torrent9 | ✅ | ⬜ |
-| TorrentByte | ✅ | ⬜ |
 | TorrentDownload | ✅ | ⬜ |
 | TorrentGalaxyClone | ✅ | ⬜ |
 | TorrentKitty | ✅ | ⬜ |

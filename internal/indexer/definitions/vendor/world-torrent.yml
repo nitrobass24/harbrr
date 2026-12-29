@@ -12,14 +12,14 @@ type: public
 encoding: UTF-8
 # to fetch current domain use https://www.torrent-site.my/
 links:
-  - https://www.darkfox8.cc/
-  - https://www.vidlox.mom/
-  - https://www.wikibox.mom/
-  - https://www.sharkibox.mom/
-  - https://www.worldivx.mom/
-  - https://www.workino.mom/
-  - https://www.oxtorrent8.cc/
-  - https://www.torrent911.mom/
+  - https://darkfox.rocks/
+  - https://vidlox.rocks/
+  - https://wikibox.rocks/
+  - https://sharkibox.rocks/
+  - https://worldivx.rocks/
+  - https://workino.rocks/
+  - https://oxtorrent.rocks/
+  - https://torrent911.rocks/
 legacylinks:
   # latest domains list
   - https://www.torrent-site.my/
@@ -52,6 +52,8 @@ legacylinks:
   - https://ww3-darkfox.officiel.cc/
   - https://ww4-darkfox.officiel.cc/
   - https://www.darkfox.ws/
+  - https://darkfox.officiel.cc/
+  - https://www.darkfox8.cc/
   # Vidlox
   - https://vidlox.ws/
   - https://ww1.fit/vidlox/
@@ -68,6 +70,8 @@ legacylinks:
   - https://ww3-vidlox.officiel.cc/
   - https://ww4-vidlox.officiel.cc/
   - https://www.vidlox.ws/
+  - https://vidlox.officiel.cc/
+  - https://www.vidlox.mom/
   # Wikibox
   - https://wikibox.ws/
   - https://ww1.fit/wikibox/
@@ -84,6 +88,8 @@ legacylinks:
   - https://ww3-wikibox.officiel.cc/
   - https://ww4-wikibox.officiel.cc/
   - https://www.wikibox.ws/
+  - https://wikibox.officiel.cc/
+  - https://www.wikibox.mom/
   # Sharkibox
   - https://ww1.fit/sharkibox/
   - https://sharkibox.store/
@@ -100,6 +106,7 @@ legacylinks:
   - https://ww4-sharkibox.officiel.cc/
   - https://sharkibox.officiel.cc/
   - https://www.sharkibox.ws/
+  - https://www.sharkibox.mom/
   # Worldivx
   - https://worldivx.ws/
   - https://ww1.fit/worldivx/
@@ -116,6 +123,8 @@ legacylinks:
   - https://ww3-worldivx.officiel.cc/
   - https://ww4-worldivx.officiel.cc/
   - https://www.worldivx.ws/
+  - https://worldivx.officiel.cc/
+  - https://www.worldivx.mom/
   # Workino
   - https://workino.ws/
   - https://ww1.fit/workino/
@@ -132,6 +141,8 @@ legacylinks:
   - https://ww3-workino.officiel.cc/
   - https://ww4-workino.officiel.cc/
   - https://www.workino.ws/
+  - https://workino.officiel.cc/
+  - https://www.workino.mom/
   # Oxtorrent
   - https://oxtorrent.ml/
   - https://ww1.fit/oxtorrent/
@@ -148,6 +159,8 @@ legacylinks:
   - https://ww3-oxtorrent.officiel.cc/
   - https://ww4-oxtorrent.officiel.cc/
   - https://www.oxtorrent.ws/
+  - https://oxtorrent.officiel.cc/
+  - https://www.oxtorrent8.cc/
   # Torrent911
   - https://ww1.fit/torrent911/
   - https://torrent911.store/
@@ -164,6 +177,8 @@ legacylinks:
   - https://ww3-torrent911.officiel.cc/
   - https://ww4-torrent911.officiel.cc/
   - https://www.torrent911.pw/
+  - https://torrent911.officiel.cc/
+  - https://www.torrent911.mom/
 
 caps:
   categorymappings:
