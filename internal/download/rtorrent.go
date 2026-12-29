@@ -62,7 +62,7 @@ func newRTorrent(c domain.DownloadClient, secret string, client *http.Client) (D
 		if transport.TLSClientConfig == nil {
 			transport.TLSClientConfig = &tls.Config{}
 		}
-		transport.TLSClientConfig.InsecureSkipVerify = true
+		transport.TLSClientConfig.InsecureSkipVerify = true //nolint:gosec // G402: the user's explicit per-client TLSSkipVerify opt-in.
 		clone.Transport = transport
 		httpClient = &clone
 	}

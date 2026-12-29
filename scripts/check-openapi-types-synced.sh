@@ -37,7 +37,7 @@ else
   changed="$(git diff --cached --name-only)"
 fi
 
-if ! printf '%s\n' "${changed}" | grep -qxF "${spec}"; then
+if ! grep -qxF "${spec}" <<<"${changed}"; then
   exit 0
 fi
 
