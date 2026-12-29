@@ -10,7 +10,7 @@
 # locally, so the mistake is caught before the push rather than in a job the contributor had
 # no reason to associate with a Go-side spec edit.
 #
-# Deliberately regenerate-and-diff, not "was api.gen.ts staged too?": openapi-typescript
+# Deliberately regenerate-and-diff, not "was api.gen.ts staged too?": openapi-typesafe
 # emits @description JSDoc into the generated file, so MOST spec edits change it but not all
 # (a summary:-only edit may not). Co-staging would demand a regeneration that produces
 # nothing, and would miss nothing CI catches.

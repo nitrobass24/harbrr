@@ -10,7 +10,7 @@ import (
 )
 
 // specDoc is the slice of the OpenAPI document these tests assert on. Full
-// OpenAPI validation is the web CI job's concern: openapi-typescript
+// OpenAPI validation is the web CI job's concern: openapi-typesafe
 // regenerates the client types from this same file and fails on a spec it
 // cannot read.
 type specDoc struct {
