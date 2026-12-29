@@ -34,12 +34,11 @@ updates:
         patterns: ["*"]
     ignore:
       # TypeScript 7 (the native/Go compiler) breaks tooling built on the JS
-      # compiler API. 7.1 was retried and typescript-eslint 8.76 still refuses
-      # to run on it. Only the minors that failed are ignored, so dependabot
-      # retries at 7.2 and that PR's CI is the revisit gate — see
-      # autobrr/harbrr#213.
+      # compiler API; typescript-eslint is the last blocker. Only 7.0.x is
+      # ignored, so dependabot keeps proposing 7.1 and that PR's CI is the
+      # revisit gate — see autobrr/harbrr#213.
       - dependency-name: "typescript"
-        versions: ["7.0.x", "7.1.x"]
+        versions: ["7.0.x"]
   - package-ecosystem: "bun" # bun.lock in website/ (the docs site)
     directory: "/website"
     schedule:
